@@ -21,15 +21,26 @@ The following is an overview of the steps to run openFABMAP in a batch processin
 
 Making sure 'good' detection of features is occurring is important to achieving positive results. The result of the FAB-MAP calculation is highly dependent on the statistics collected from training data. If the feature detection is noisy and inconsistent it will be reflecting in the results. It is often poor feature detection that hinders performance.
 
-Good detection should: * Have similar amounts of features in each frame. Depending on the video resolution and richness of the environment this could be ~50 - 500. * Not detect features on bland/uninformative areas on an image. This is just added noise to the system. * Consistently detect features in the same location or from the same objects. In continuous videos you should be able to 'track' features along with the movement of the object yourself.
+Good detection should: 
+* Have similar amounts of features in each frame. Depending on the video resolution and richness of the environment this could be ~50 - 500. 
+* Not detect features on bland/uninformative areas on an image. This is just added noise to the system. 
+* Consistently detect features in the same location or from the same objects. In continuous videos you should be able to 'track' features along with the movement of the object yourself.
 
-Feature detection can be adjusted: * Change feature detection type. Many features exist in openCV (SIFT, SURF, STAR, MSER) * Change feature detection thresholds. The default thresholds for detection may not work for every dataset and environment type.
+Feature detection can be adjusted: 
+* Change feature detection type. Many features exist in openCV (SIFT, SURF, STAR, MSER) 
+* Change feature detection thresholds. The default thresholds for detection may not work for every dataset and environment type.
 
 ## Vocabulary
 
 The visual vocabulary is another common source of reduced performance. The vocabulary quantises the high dimensional feature descriptor by assigning it part of a single class.
 
-Factors affecting the vocabulary: * The number of words. More words in the vocabulary makes openFABMAP more specific. The number of words that should be chosen will be dependent on the size and variance in appearance of the physical environment, as well as the number of features extracted from the training data. As a reference point: * Cummins & Newman 2008 - high definition outdoor dataset ~10,000 words * Glover et al. 2010 - standard definition outdoor dataset ~6,000 words. * Cummins & Newman 2010 - 1,000km outdoor dataset ~100,000 words. * The clustering method. Cummins & Newman 2010 discusses the use of the popular k-means algorithm, concluding in a reduced performance for FAB-MAP applications. The modified sequential clustering algorithm provided is an alternative that avoids the over-generalising that affects k-means. * The more data you can throw at the codebook training stage the better!
+Factors affecting the vocabulary: 
+* The number of words. More words in the vocabulary makes openFABMAP more specific. The number of words that should be chosen will be dependent on the size and variance in appearance of the physical environment, as well as the number of features extracted from the training data. As a reference point: 
+  * Cummins & Newman 2008 - high definition outdoor dataset ~10,000 words 
+  * Glover et al. 2010 - standard definition outdoor dataset ~6,000 words. 
+  * Cummins & Newman 2010 - 1,000km outdoor dataset ~100,000 words. 
+* The clustering method. Cummins & Newman 2010 discusses the use of the popular k-means algorithm, concluding in a reduced performance for FAB-MAP applications. The modified sequential clustering algorithm provided is an alternative that avoids the over-generalising that affects k-means. 
+* The more data you can throw at the codebook training stage the better!
 
 ## Training Dataset
 
@@ -40,4 +51,10 @@ Factors affecting the vocabulary: * The number of words. More words in the vocab
 
 ## Visualising Results
 
-The results file is a confusion matrix stored as text. This can be analysed with your preferred method. A simple qualitative method is as follow: * Import the confusion matrix into matlab. * Navigate to the results.txt file within the matlab directory window * Select 'import data' within the right-click context menu * Use the 'imagesc' command. e.g. imagesc(results) * For better contrast set the colour map to gray. e.g. colormap('gray') * Sections of the dataset which are 'loop closures' should appear as strongly matched (white) diagonals. See the sample dataset for an example.
+The results file is a confusion matrix stored as text. This can be analysed with your preferred method. A simple qualitative method is as follow: 
+* Import the confusion matrix into matlab. 
+* Navigate to the results.txt file within the matlab directory window 
+* Select 'import data' within the right-click context menu 
+* Use the 'imagesc' command. e.g. imagesc(results) 
+* For better contrast set the colour map to gray. e.g. colormap('gray') 
+* Sections of the dataset which are 'loop closures' should appear as strongly matched (white) diagonals. See the sample dataset for an example.
