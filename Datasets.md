@@ -1,6 +1,17 @@
 ***
 ### St Lucia Multiple Times of Day
 
+```
+@inproceedings{
+   author = {Glover, A. and Maddern, W. and Milford, M. and Wyeth, G.},
+   title = {FAB-MAP + RatSLAM: Appearance-based SLAM for multiple times of day},
+   booktitle = {The International Conference on Robotics and Automation},
+   address = {Anchorage, USA},
+   publisher = {IEEE},
+   year = {2010}
+}
+```
+
 * [100909_0845](https://mega.nz/#!nE4g0LzZ!c8eL_H3ZfXElqEukw38i32p5cjwusTuNJYYeEP1d5Pg)
 * [100909_1000](https://mega.nz/#!TVRXlDZR!WUJad1yQunPLpA38Z0rPqBeXXh4g_jnt4n-ZjDF8hKw)
 * [100909_1210](https://mega.nz/#!LNRkiZAB!LemKJHU7kDunl_9CMQM6xCUdLzVhMYqE3DIZ6QVDOUo)
