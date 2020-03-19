@@ -13,3 +13,12 @@
 * [210809_1210](https://mega.nz/#!PAgWSIhD!UeeA6knWL3pDh_IczbYkcA1R1MwSZ2vhEg2DTr1_oNw)
 
 ***
+### Gardens Point Walking
+* [zip file](https://mega.nz/#!XAZHgZYa!Rp83z96sc5iiSeV2LC1INyNTYt3JM2utQ8_9yms3Fg8)
+***
+### South Bank Bicycle
+* [zip file](https://mega.nz/#!3FJ1DDTB!yu4SloQSCpMYDfJepjCmv4U6RcUIXnwYRH7Kmr9RmBM)
+***
+### Walking Antico
+* [folder of videos](https://mega.nz/#F!3AJHyBzT!AoI1jQ7LmWSw-siJOtUD9A)
+
